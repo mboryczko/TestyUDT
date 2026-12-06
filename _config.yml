@@ -1,0 +1,6 @@
+title: Testy UDT
+description: Nauka do egzaminów UDT na iPhone'a i Androida
+lang: pl
+theme: jekyll-theme-primer
+exclude:
+  - README.md
